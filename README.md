@@ -11,7 +11,7 @@ Snapora is a Windows x64 screenshot tool built with Flutter. Press **Print Scree
 
 ## Get started
 
-Run `SnaporaSetup.exe` to install Snapora for your Windows account. Open Snapora from the Start menu.
+Run `SnaporaSetup.exe` to install Snapora for your Windows account. On the final screen, choose whether to create a desktop shortcut and launch Snapora. You can also open it from the Start menu.
 
 1. Press **Print Screen** or click the Snapora tray icon. If Windows has reserved the key, use **Ctrl+Shift+4**. The capture button in Settings shows the active shortcut.
 2. Drag to select an area across one or more monitors. Use the handles to resize it or the move tool to reposition it. The size appears above the selection in pixels.
