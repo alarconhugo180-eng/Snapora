@@ -83,3 +83,7 @@ This produces `build\installer\SnaporaSetup.exe`.
 ### Dependency compatibility
 
 The lockfile pins the resolved versions. `screen_capturer_windows` 0.2.2 requires `win32` below 6. Check compatibility across that package, `win32` 5.x, and `flutter_secure_storage` 10.x before upgrading.
+
+## License
+
+Snapora is available under the [MIT License](LICENSE).
