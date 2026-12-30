@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 330" width="1120" height="330" role="img" aria-labelledby="title">
+  <title id="title">Snapora for Windows. A mountain landscape selected for capture and marked with an arrow.</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#09111e"/><stop offset="1" stop-color="#102d3a"/></linearGradient>
+    <linearGradient id="sky" x2=".3" y2="1"><stop stop-color="#396daa"/><stop offset=".68" stop-color="#92e5dc"/><stop offset="1" stop-color="#fff4c8"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#7ce9e1" opacity=".19"/></pattern>
+    <clipPath id="frame"><rect x="608" y="63" width="377" height="191" rx="3"/></clipPath>
+    <g id="scene">
+      <rect x="536" y="0" width="584" height="330" fill="url(#sky)"/>
+      <circle cx="887" cy="128" r="34" fill="#fff3c4"/>
+      <path d="M536 207 706 109 741 137 775 121 902 199 1037 115 1120 169V330H536" fill="#43869a"/>
+      <path d="M536 196 653 150 802 222 966 155 1120 210V330H536" fill="#215773"/>
+      <path d="M536 169 777 249 916 216 1120 135V330H536" fill="#10364f"/>
+      <path d="M536 281 692 215 890 265 1120 215V330H536" fill="#0b243b"/>
+    </g>
+    <linearGradient id="veil"><stop stop-color="#0b1825"/><stop offset="1" stop-color="#0b1825" stop-opacity=".75"/></linearGradient>
+  </defs>
+  <rect width="1120" height="330" fill="url(#bg)"/>
+  <use href="#scene"/><rect x="536" width="584" height="330" fill="url(#veil)"/>
+  <rect x="438" width="682" height="330" fill="url(#dots)"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <g fill="none" stroke="#5af5cd" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" transform="translate(63 87)">
+      <path d="M0 19V6Q0 0 6 0H20M43 0H57Q63 0 63 6V19M0 43V57Q0 63 6 63H20M43 63H57Q63 63 63 57V43M18 45 44 19H29M44 19V34"/>
+    </g>
+    <text x="150" y="151" font-size="83" font-weight="700" letter-spacing="-3" fill="#f6fafc">Snapora</text>
+    <text x="61" y="207" font-size="29" fill="#d0e2ef">Capture. Annotate. Share.</text>
+    <text x="63" y="251" font-size="15" font-weight="600" letter-spacing="3" fill="#5af5cd">WINDOWS  /  x64</text>
+    <use href="#scene" clip-path="url(#frame)"/>
+    <rect x="608" y="63" width="377" height="191" rx="3" stroke="#5af5cd" stroke-width="3" fill="none"/>
+    <path d="M608 63H985V254H608Z" stroke="#fff" stroke-width="9" stroke-linecap="square" stroke-dasharray="0 377 0 191" fill="none"/>
+    <text x="608" y="45" fill="#c2fff0" font-size="17">754 × 382</text>
+    <path d="M729 200Q766 136 838 131M819 114 841 131 822 151" stroke="#fff" fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="717" cy="207" r="19" fill="#5af5cd"/><text x="717" y="215" text-anchor="middle" font-size="22" font-weight="700" fill="#0a2233">1</text>
+    <rect x="1003" y="62" width="49" height="193" rx="14" fill="#0b1625"/>
+    <rect x="1009" y="68" width="37" height="37" rx="9" fill="#5af5cd"/>
+    <path d="M1019 95 1036 78H1024M1036 78V90" stroke="#102130" stroke-width="3" fill="none"/>
+    <path d="M1018 121H1037V138H1018Z M1018 166V162H1037V166M1027.5 162V182M1022 182H1033" stroke="#e6f1ff" stroke-width="2.4" fill="none"/>
+    <circle cx="1027.5" cy="225" r="11" fill="#5af5cd"/>
+  </g>
+</svg>
